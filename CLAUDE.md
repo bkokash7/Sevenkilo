@@ -1,7 +1,7 @@
 # sevenkilo.com — CLAUDE.md
 
 ## Deployment
-Pure static HTML/CSS/JS. No build step, no bundler, no config file beyond `CNAME` (value: `sevenkilo.com`). Deployed from `main` to Cloudflare Pages. `_redirects` holds the /packlist/ redirect. No `_headers` or `wrangler.toml` exist.
+Pure static HTML/CSS/JS. No build step, no bundler, no config file beyond `CNAME` (value: `sevenkilo.com`). Deployed from `main` by **GitHub Pages**, behind Cloudflare's proxy (checked 29 Nov 2026: responses carry `x-github-request-id`). GitHub Pages ignores `_redirects`, so that file does nothing; the /packlist redirect is a Cloudflare Redirect Rule on the sevenkilo.com zone ("Old 7K PackList page to 7kpacklist.com"). Server-side redirects or headers go in Cloudflare, not in files here. No `_headers` or `wrangler.toml` exist.
 
 ## Page inventory
 
@@ -9,7 +9,7 @@ Pure static HTML/CSS/JS. No build step, no bundler, no config file beyond `CNAME
 |-----|------|-------|
 | `/` | `index.html` | Homepage, links to five divisions |
 | `/apps/` | `apps/index.html` | App grid, seven apps |
-| `/packlist/` | (none) | 301 redirect to https://www.7kpacklist.com via `_redirects`. The page was removed when PackList got its own site. Do not recreate it. |
+| `/packlist/` | (none) | 301 redirect to https://www.7kpacklist.com via a Cloudflare Redirect Rule (https only). The page was removed when PackList got its own site. Do not recreate it. |
 | `/b/*` | (not in this repo) | 7K PackList QR label page and API, a separate Cloudflare Worker (`packlist-labels`, source in the PackList7K repo `labels-worker/`). Never add files under `/b/` here. |
 | `/7kilofm/` | `7kilofm/index.html` | Detail + inline privacy + terms |
 | `/7kiloworkout/` | `7kiloworkout/index.html` | Detail + inline privacy + terms |
