@@ -28,6 +28,16 @@ Korrvox, Mitivox, and 7K PackList have separate domains (`korrvox.com`, `mitivox
 
 `index.html` contains a one-line script that redirects `#zyggly-privacy` to `zyggly/#privacy` for legacy App Store listing links. Do not remove it.
 
+## Search and AI visibility (added 7 Dec 2026)
+
+- Canonical host is `https://sevenkilo.com/` (apex, trailing-slash paths); `www` 301-redirects to it. Every canonical, `og:url`, JSON-LD URL, `sitemap.xml`, `robots.txt`, `llms.txt` and `indexnow.py` uses that form.
+- `robots.txt` welcomes search and AI crawlers and points at `sitemap.xml`. Cloudflare's "Manage robots.txt" and "Block AI bots" for the zone must stay off, or Cloudflare prepends its own Disallow rules and returns 403 to GPTBot, ClaudeBot and PerplexityBot.
+- `sitemap.xml` lists every page. Update `lastmod` when a page changes, and add new pages.
+- `llms.txt` is a plain-text summary for AI assistants, with a full Zyggly section. Keep its facts (price, version, games) in step with `zyggly/index.html` and the App Store listing.
+- `zyggly/index.html` head carries canonical, Open Graph and Twitter tags (share image `assets/img/zyggly/share.png`, 1200x630), the Smart App Banner (`apple-itunes-app`) and JSON-LD (Organization, WebPage, BreadcrumbList, MobileApplication with both offers). Update `softwareVersion`, `dateModified` and the offers when Zyggly ships a new version or changes price.
+- `index.html` holds the Google Search Console verification tag (property `https://sevenkilo.com/`, Seven Kilo Gmail account). Do not remove it. Bing Webmaster Tools was imported from Search Console.
+- After each push, once Pages has deployed, run `python3 indexnow.py` (or `python3 indexnow.py zyggly/` for one page). The key file is the 32-character `.txt` in the root; don't delete it.
+
 ## Palette
 
 ```

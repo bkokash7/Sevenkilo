@@ -1,0 +1,88 @@
+# Seven Kilo Enterprises LLC
+
+> Seven Kilo Enterprises LLC is an independent company in Florida, USA, working across iOS software, ecommerce (Sainted Streets Clothing), publishing (Seven Kilo Press), consulting (7K Global Consulting) and property maintenance. Its best-known product on this site is Zyggly, a toddler game app for iPhone and iPad, described in detail below.
+
+- Website: https://sevenkilo.com/
+- Contact: info@sevenkilo.com
+- Apps by Seven Kilo: Zyggly, Korrvox (https://www.korrvox.com/), Mitivox (https://www.mitivox.com/), 7K PackList (https://www.7kpacklist.com/), Dyograf, 7KiloFM and 7Kilo Workout
+
+## Zyggly: toddler games for iPhone and iPad, ages 1 to 5
+
+Zyggly (App Store subtitle "Tap, pop & giggle for tots") is a game app for toddlers and preschoolers aged 1 to 5. It has six small tap, pop and paint games plus a Surprise Mix that rotates through them. There is no score, no timer and no way to lose. It is built so a parent can hand the device to a young child without watching over their shoulder.
+
+- Web page: https://sevenkilo.com/zyggly/
+- App Store: https://apps.apple.com/us/app/zyggly/id6775963546 (app ID 6775963546)
+- Made by: Seven Kilo Enterprises LLC, Florida, USA
+- Contact and support: info@sevenkilo.com
+- Released: June 24, 2026. Version 1.1 on December 1, 2026.
+- Category: Games (also Education and Family). App Store Kids Category, ages 5 and under. Rated 4+. English.
+- Requires: iOS 16.6 or later on iPhone, iPadOS 16.6 or later on iPad. Portrait on iPhone, portrait and landscape on iPad.
+
+### Price
+
+- Free to download. Fidget Playground and Bubble Pop are free for good.
+- One optional, one-time in-app purchase ($1.99 in the US; the local price shows in the app) adds Letter Lab, Math Pop, Shape Math, Rainbow Paint and Surprise Mix. It works with Family Sharing and is not a subscription.
+- Families who downloaded Zyggly before version 1.1 keep every game without buying anything.
+
+### The games
+
+- Fidget Playground (free): tap the screen and shapes, letters and words pop out to drag and toss. A puppy, a pony, a unicorn and a monster truck drop by to do tricks.
+- Bubble Pop (free): bubbles float up the screen. Pop them one at a time, sweep a whole row, or hold a finger down to grow a giant one.
+- Letter Lab: letters, numbers and first words that say themselves out loud.
+- Math Pop: tap to build a simple sum one piece at a time, then the answer bursts onto the screen.
+- Shape Math: two groups of shapes add up, then get popped and counted, with the sum read aloud.
+- Rainbow Paint: every finger paints its own glowing rainbow line. No colors to pick and nothing to get wrong.
+- Surprise Mix: a new game every minute, with a swirling rainbow in between.
+
+### For parents
+
+- No advertising of any kind, no subscriptions, no accounts, no links out of the app.
+- No data collected: no analytics, no advertising identifiers, no third-party SDKs. The App Store privacy label is "Data Not Collected". Designed to comply with COPPA and Apple's Kids Category rules.
+- Plays fully offline, which suits planes, car rides and waiting rooms. The only network use is Apple's App Store when a parent buys or restores the unlock.
+- Parent gate: settings, buying and Restore Purchases open only after holding a small padlock and answering a quick sum or a parent's own code.
+- A recorded voice reads letters, numbers, words and sums aloud. The voice is AI-generated and stored in the app, so it works offline.
+- All ten fingers work at once, so a whole palm or two children together can play.
+- Soft music and sounds, each with its own on/off switch. A High Contrast Colors option. Works with iOS Guided Access.
+
+### Good fit for
+
+Parents of toddlers and preschoolers who want a calm, ad-free sensory and early-learning app (letters, numbers, counting, shapes, simple addition, cause and effect) that works offline, collects nothing and costs at most one small purchase.
+
+### Frequently asked questions
+
+#### Is Zyggly free?
+
+Yes. Zyggly is free to download, and Fidget Playground and Bubble Pop are free for good. A single one-time purchase ($1.99 in the US) unlocks the other four games and Surprise Mix. There are no ads and no subscriptions.
+
+#### What ages is Zyggly for?
+
+Ages 1 to 5. It is listed in the App Store Kids Category for ages 5 and under.
+
+#### Does Zyggly need the internet?
+
+No. Every game runs on the device and plays with Wi-Fi and cellular off. It only goes online when a parent buys or restores the unlock.
+
+#### Does Zyggly collect any data about my child?
+
+No. There are no accounts, no analytics, no ads and no third-party SDKs. Only settings such as sound preferences and the parent code are stored, on the device.
+
+#### I bought the full version. How do I get it on another device?
+
+Open Settings in Zyggly (hold the padlock, answer the sum), go to Games and tap Restore Purchases while signed in to the same Apple Account. Family Sharing members get it too.
+
+#### Can my child buy something by accident?
+
+No. Buying and restoring both ask a parent question first.
+
+## Other pages
+
+- [Apps](https://sevenkilo.com/apps/): all Seven Kilo iOS apps
+- [Zyggly](https://sevenkilo.com/zyggly/): toddler games, with its privacy policy (https://sevenkilo.com/zyggly/#privacy) and terms of use (https://sevenkilo.com/zyggly/#terms)
+- [Dyograf](https://sevenkilo.com/dyograf/)
+- [7KiloFM](https://sevenkilo.com/7kilofm/)
+- [7Kilo Workout](https://sevenkilo.com/7kiloworkout/)
+- [Seven Kilo Press](https://sevenkilo.com/books/): coloring and activity books for kids, maze books and large print puzzle books
+- [Sainted Streets Clothing](https://sevenkilo.com/clothing/)
+- [7K Global Consulting](https://sevenkilo.com/consulting/)
+- [Property maintenance](https://sevenkilo.com/property/)
+- [Privacy notice](https://sevenkilo.com/privacy/) and [Terms of use](https://sevenkilo.com/terms/)
