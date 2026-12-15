@@ -24,7 +24,9 @@ Pure static HTML/CSS/JS. No build step, no bundler, no config file beyond `CNAME
 | `/privacy/` | `privacy/index.html` | Site-level notice; links to app `#privacy` anchors |
 | `/terms/` | `terms/index.html` | Site-level terms |
 
-Korrvox, Mitivox, and 7K PackList have separate domains (`korrvox.com`, `mitivox.com`, `7kpacklist.com`) and appear as external links in the apps grid only — no detail pages here.
+Korrvox, Mitivox, 7K PackList and Dyograf have separate domains (`korrvox.com`, `mitivox.com`, `7kpacklist.com`, `dyograf.com`) and appear as external links in the apps grid. Dyograf's old `/dyograf/` page and its privacy and terms pages stay here (the footer links to them), but the grid card goes to www.dyograf.com.
+
+Apps grid order: published App Store apps first (Mitivox, Korrvox, Zyggly), then apps with their own site, then apps without one.
 
 `index.html` contains a one-line script that redirects `#zyggly-privacy` to `zyggly/#privacy` for legacy App Store listing links. Do not remove it.
 
