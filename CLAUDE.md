@@ -13,18 +13,17 @@ Pure static HTML/CSS/JS. No build step, no bundler, no config file beyond `CNAME
 | `/b/*` | (not in this repo) | 7K PackList QR label page and API, a separate Cloudflare Worker (`packlist-labels`, source in the PackList7K repo `labels-worker/`). Never add files under `/b/` here. |
 | `/7kilofm/` | `7kilofm/index.html` | Detail + inline privacy + terms |
 | `/7kiloworkout/` | `7kiloworkout/index.html` | Detail + inline privacy + terms |
-| `/dyograf/` | `dyograf/index.html` | Detail page; legal block links to the two pages below |
-| `/dyograf/privacy/` | `dyograf/privacy/index.html` | Dyograf Privacy Policy, text copied word for word from the app's PrivacyPolicyView.swift. Do not edit wording here; change the app source and recopy |
-| `/dyograf/terms/` | `dyograf/terms/index.html` | Dyograf Terms of Use, copied word for word from TermsOfUseView.swift. Same rule |
+| `/dyograf/`, `/dyograf/privacy/`, `/dyograf/terms/` | `dyograf/**/index.html` | Forwarding pages only, for old links. Dyograf and its policies live at www.dyograf.com. Do not put content or footer links here |
+| `/contact/` | `contact/index.html` | The only page that shows the email address. See "Email addresses" |
 | `/zyggly/` | `zyggly/index.html` | Detail + inline privacy + terms |
 | `/consulting/` | `consulting/index.html` | Links out to 7kglobalconsulting.com |
 | `/clothing/` | `clothing/index.html` | Links out to saintedstreets.com (custom store; replaced the old Wix store at saintedstreetsclothing.com in Nov 2026) |
-| `/property/` | `property/index.html` | No external site, contact by email |
+| `/property/` | `property/index.html` | No external site, contact through `/contact/` |
 | `/books/` | `books/index.html` | Publishing division. Seven Kilo Press (an imprint of the LLC, not a registered trade name). Grid of all books (cover, title, one-line description); covers in `assets/img/books/` (300px wide) link to each book page on sevenkilopress.com, never straight to Amazon. Add new books here when they are added to sevenkilopress.com |
 | `/privacy/` | `privacy/index.html` | Site-level notice; links to app `#privacy` anchors |
 | `/terms/` | `terms/index.html` | Site-level terms |
 
-Korrvox, Mitivox, 7K PackList and Dyograf have separate domains (`korrvox.com`, `mitivox.com`, `7kpacklist.com`, `dyograf.com`) and appear as external links in the apps grid. Dyograf's old `/dyograf/` page and its privacy and terms pages stay here (the footer links to them), but the grid card goes to www.dyograf.com.
+Korrvox, Mitivox, 7K PackList and Dyograf have separate domains (`korrvox.com`, `mitivox.com`, `7kpacklist.com`, `dyograf.com`) and appear as external links in the apps grid. Dyograf's old pages here only forward to www.dyograf.com.
 
 Apps grid order: published App Store apps first (Mitivox, Korrvox, Zyggly), then apps with their own site, then apps without one.
 
@@ -39,6 +38,10 @@ Apps grid order: published App Store apps first (Mitivox, Korrvox, Zyggly), then
 - `zyggly/index.html` head carries canonical, Open Graph and Twitter tags (share image `assets/img/zyggly/share.png`, 1200x630), the Smart App Banner (`apple-itunes-app`) and JSON-LD (Organization, WebPage, BreadcrumbList, MobileApplication with both offers). Update `softwareVersion`, `dateModified` and the offers when Zyggly ships a new version or changes price.
 - `index.html` holds the Google Search Console verification tag (property `https://sevenkilo.com/`, Seven Kilo Gmail account). Do not remove it. Bing Webmaster Tools was imported from Search Console.
 - After each push, once Pages has deployed, run `python3 indexnow.py` (or `python3 indexnow.py zyggly/` for one page). The key file is the 32-character `.txt` in the root; don't delete it.
+
+## Email addresses (owner's rule, 18 Dec 2026)
+
+Never write an email address or a `mailto:` link in any page, structured data, or `llms.txt`. Link to the contact page of the right brand instead. `/contact/` shows the address only after a button press; `assets/js/contact.js` puts it together in the browser. The contact page is `noindex`, is blocked in `robots.txt`, and stays out of `sitemap.xml`.
 
 ## Palette
 
@@ -114,7 +117,7 @@ Font size base: `16px`. Body line-height: `1.65`.
 
 **Division skin classes** on `<main>`: `tech` (apps), `cons` (consulting, no visual overrides), `street` (clothing). Property and legal pages have no `<main>` class.
 
-**Footer** is identical on every page (includes Dyograf Privacy and Dyograf Terms links). Copy it as-is and update relative paths. Ends with `<script src="../assets/js/site.js"></script>` — the only JS on the site (mobile drawer toggle).
+**Footer** is identical on every page (Privacy, Terms, Contact). Copy it as-is and update relative paths. Ends with `<script src="../assets/js/site.js"></script>` (mobile drawer toggle). `contact/index.html` also loads `assets/js/contact.js`.
 
 **Font `<link>` tags** must be included on every page. The full Google Fonts URL loads Space Grotesk, IBM Plex Sans, IBM Plex Mono, and Playfair Display in one request.
 

@@ -3,7 +3,7 @@
 > Seven Kilo Enterprises LLC is an independent company in Florida, USA, working across iOS software, ecommerce (Sainted Streets Clothing), publishing (Seven Kilo Press), consulting (7K Global Consulting) and property maintenance. Its best-known product on this site is Zyggly, a toddler game app for iPhone and iPad, described in detail below.
 
 - Website: https://sevenkilo.com/
-- Contact: info@sevenkilo.com
+- Contact: https://sevenkilo.com/contact/
 - Apps by Seven Kilo: Zyggly, Korrvox (https://www.korrvox.com/), Mitivox (https://www.mitivox.com/), 7K PackList (https://www.7kpacklist.com/), Dyograf (https://www.dyograf.com/), 7KiloFM and 7Kilo Workout
 
 ## Zyggly: toddler games for iPhone and iPad, ages 1 to 5
@@ -13,7 +13,7 @@ Zyggly (App Store subtitle "Tap, pop & giggle for tots") is a game app for toddl
 - Web page: https://sevenkilo.com/zyggly/
 - App Store: https://apps.apple.com/us/app/zyggly/id6775963546 (app ID 6775963546)
 - Made by: Seven Kilo Enterprises LLC, Florida, USA
-- Contact and support: info@sevenkilo.com
+- Contact and support: https://sevenkilo.com/contact/
 - Released: June 24, 2026. Version 1.1 on December 1, 2026.
 - Category: Games (also Education and Family). App Store Kids Category, ages 5 and under. Rated 4+. English.
 - Requires: iOS 16.6 or later on iPhone, iPadOS 16.6 or later on iPad. Portrait on iPhone, portrait and landscape on iPad.
@@ -78,7 +78,7 @@ No. Buying and restoring both ask a parent question first.
 
 - [Apps](https://sevenkilo.com/apps/): all Seven Kilo iOS apps
 - [Zyggly](https://sevenkilo.com/zyggly/): toddler games, with its privacy policy (https://sevenkilo.com/zyggly/#privacy) and terms of use (https://sevenkilo.com/zyggly/#terms)
-- [Dyograf](https://sevenkilo.com/dyograf/)
+- [Dyograf](https://www.dyograf.com/)
 - [7KiloFM](https://sevenkilo.com/7kilofm/)
 - [7Kilo Workout](https://sevenkilo.com/7kiloworkout/)
 - [Seven Kilo Press](https://sevenkilo.com/books/): conversation books for parents and young children, coloring and activity books for kids, maze books and large print puzzle books
